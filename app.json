@@ -1,0 +1,300 @@
+{
+  "id": "banca",
+  "name": "BANCA",
+  "tagline": "bănci pentru un popas",
+  "singular": "Bancă",
+  "icon": "🪑",
+  "color": "#6f4a35",
+  "data": "https://chiuta.ro/vatra-date/banca/",
+  "tag": "vatra-banca",
+  "version": "0.6.0",
+  "fields": {
+    "backrest": "Spătar",
+    "armrest": "Cotiere",
+    "covered": "Acoperită",
+    "material": "Material",
+    "seats": "Locuri"
+  },
+  "values": {
+    "yes": "da",
+    "no": "nu",
+    "wood": "lemn",
+    "metal": "metal",
+    "stone": "piatră",
+    "concrete": "beton",
+    "plastic": "plastic"
+  },
+  "reports": {
+    "ok": "✅ Bună de stat",
+    "broken": "🔧 Stricată",
+    "gone": "❌ Nu mai există"
+  },
+  "bad": [
+    "broken",
+    "gone"
+  ],
+  "filters": [
+    {
+      "id": "arm",
+      "tag": "armrest",
+      "value": "yes",
+      "label": "💪 Cu cotiere"
+    },
+    {
+      "id": "cov",
+      "tag": "covered",
+      "value": "yes",
+      "label": "☂️ Acoperită"
+    }
+  ],
+  "i18n": {
+    "en": {
+      "tagline": "benches for a rest",
+      "singular": "Bench",
+      "fields": {
+        "backrest": "Backrest",
+        "armrest": "Armrests",
+        "covered": "Covered",
+        "material": "Material",
+        "seats": "Seats"
+      },
+      "values": {
+        "yes": "yes",
+        "no": "no",
+        "wood": "wood",
+        "metal": "metal",
+        "stone": "stone",
+        "concrete": "concrete",
+        "plastic": "plastic"
+      },
+      "reports": {
+        "ok": "✅ Fine to sit",
+        "broken": "🔧 Broken",
+        "gone": "❌ Gone"
+      },
+      "filters": {
+        "arm": "💪 Armrests",
+        "cov": "☂️ Covered"
+      }
+    },
+    "hu": {
+      "tagline": "padok a pihenéshez",
+      "singular": "Pad",
+      "fields": {
+        "backrest": "Háttámla",
+        "armrest": "Karfa",
+        "covered": "Fedett",
+        "material": "Anyag",
+        "seats": "Ülőhely"
+      },
+      "values": {
+        "yes": "igen",
+        "no": "nem",
+        "wood": "fa",
+        "metal": "fém",
+        "stone": "kő",
+        "concrete": "beton",
+        "plastic": "műanyag"
+      },
+      "reports": {
+        "ok": "✅ Használható",
+        "broken": "🔧 Törött",
+        "gone": "❌ Már nincs ott"
+      },
+      "filters": {
+        "arm": "💪 Karfás",
+        "cov": "☂️ Fedett"
+      }
+    },
+    "de": {
+      "tagline": "Bänke zum Ausruhen",
+      "singular": "Bank",
+      "fields": {
+        "backrest": "Rückenlehne",
+        "armrest": "Armlehnen",
+        "covered": "Überdacht",
+        "material": "Material",
+        "seats": "Sitzplätze"
+      },
+      "values": {
+        "yes": "ja",
+        "no": "nein",
+        "wood": "Holz",
+        "metal": "Metall",
+        "stone": "Stein",
+        "concrete": "Beton",
+        "plastic": "Kunststoff"
+      },
+      "reports": {
+        "ok": "✅ Nutzbar",
+        "broken": "🔧 Kaputt",
+        "gone": "❌ Nicht mehr da"
+      },
+      "filters": {
+        "arm": "💪 Armlehnen",
+        "cov": "☂️ Überdacht"
+      }
+    },
+    "fr": {
+      "tagline": "des bancs pour souffler",
+      "singular": "Banc",
+      "fields": {
+        "backrest": "Dossier",
+        "armrest": "Accoudoirs",
+        "covered": "Abrité",
+        "material": "Matériau",
+        "seats": "Places"
+      },
+      "values": {
+        "yes": "oui",
+        "no": "non",
+        "wood": "bois",
+        "metal": "métal",
+        "stone": "pierre",
+        "concrete": "béton",
+        "plastic": "plastique"
+      },
+      "reports": {
+        "ok": "✅ Utilisable",
+        "broken": "🔧 Cassé",
+        "gone": "❌ Disparu"
+      },
+      "filters": {
+        "arm": "💪 Accoudoirs",
+        "cov": "☂️ Abrité"
+      }
+    }
+  },
+  "landing": {
+    "ro": {
+      "headline": "Unde mă pot așeza?",
+      "lead": "Bănci publice cu spătar din România, așa cum sunt marcate în OpenStreetMap, plus ce raportează oamenii.",
+      "cards": [
+        [
+          "🚶",
+          "Popas pe drum",
+          "Util când mergi încet și ai nevoie de pauze."
+        ],
+        [
+          "🔧",
+          "Bancă stricată?",
+          "Raportează o bancă ruptă sau dispărută."
+        ]
+      ],
+      "faq": [
+        [
+          "De ce nu văd o bancă din fața mea?",
+          "Apar doar băncile marcate în OpenStreetMap ca având spătar. O poți completa acolo."
+        ],
+        [
+          "Cotierele și acoperișul sunt mereu indicate?",
+          "Nu. Multe bănci nu au aceste detalii, deci filtrele le pot ascunde."
+        ]
+      ]
+    },
+    "en": {
+      "headline": "Where can I sit?",
+      "lead": "Public benches with a backrest in Romania, as tagged in OpenStreetMap, plus people’s reports.",
+      "cards": [
+        [
+          "🚶",
+          "A rest on the way",
+          "Handy when you walk slowly and need breaks."
+        ],
+        [
+          "🔧",
+          "Broken bench?",
+          "Report a damaged or missing bench."
+        ]
+      ],
+      "faq": [
+        [
+          "Why is a bench missing?",
+          "Only benches tagged with a backrest in OpenStreetMap appear. You can add the detail there."
+        ],
+        [
+          "Are armrests and cover always known?",
+          "No. Many benches lack these details, so filters may hide them."
+        ]
+      ]
+    },
+    "hu": {
+      "headline": "Hol ülhetek le?",
+      "lead": "Háttámlás nyilvános padok Romániában az OpenStreetMap jelölései szerint, jelentésekkel.",
+      "cards": [
+        [
+          "🚶",
+          "Pihenő útközben",
+          "Hasznos, ha lassan jársz és meg kell állnod."
+        ],
+        [
+          "🔧",
+          "Törött pad?",
+          "Jelentsd a sérült vagy eltűnt padot."
+        ]
+      ],
+      "faq": [
+        [
+          "Miért hiányzik egy pad?",
+          "Csak az OpenStreetMapben háttámlásnak jelölt padok látszanak. Ott kiegészítheted."
+        ],
+        [
+          "A karfa és a tető mindig ismert?",
+          "Nem. Sok padnál hiányzik, ezért a szűrők elrejthetik őket."
+        ]
+      ]
+    },
+    "de": {
+      "headline": "Wo kann ich sitzen?",
+      "lead": "Öffentliche Bänke mit Rückenlehne in Rumänien laut OpenStreetMap, dazu Meldungen.",
+      "cards": [
+        [
+          "🚶",
+          "Pause unterwegs",
+          "Praktisch, wenn man langsam geht und Pausen braucht."
+        ],
+        [
+          "🔧",
+          "Bank kaputt?",
+          "Beschädigte oder fehlende Bänke melden."
+        ]
+      ],
+      "faq": [
+        [
+          "Warum fehlt eine Bank?",
+          "Nur in OpenStreetMap mit Rückenlehne erfasste Bänke erscheinen. Dort kannst du sie ergänzen."
+        ],
+        [
+          "Sind Armlehnen und Dach immer bekannt?",
+          "Nein. Oft fehlen die Angaben, Filter blenden solche Bänke aus."
+        ]
+      ]
+    },
+    "fr": {
+      "headline": "Où m’asseoir ?",
+      "lead": "Bancs publics avec dossier en Roumanie selon OpenStreetMap, avec les signalements.",
+      "cards": [
+        [
+          "🚶",
+          "Une pause en chemin",
+          "Utile quand on marche lentement et qu’il faut s’arrêter."
+        ],
+        [
+          "🔧",
+          "Banc cassé ?",
+          "Signalez un banc abîmé ou disparu."
+        ]
+      ],
+      "faq": [
+        [
+          "Pourquoi un banc manque-t-il ?",
+          "Seuls les bancs notés avec dossier dans OpenStreetMap apparaissent. Vous pouvez l’y préciser."
+        ],
+        [
+          "Accoudoirs et abri sont-ils toujours connus ?",
+          "Non. Ces détails manquent souvent ; les filtres masquent alors le banc."
+        ]
+      ]
+    }
+  }
+}
