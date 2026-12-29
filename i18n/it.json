@@ -1,0 +1,55 @@
+{
+ "tagline": "panchine per una sosta",
+ "singular": "Panchina",
+ "fields": {
+  "backrest": "Schienale",
+  "armrest": "Braccioli",
+  "covered": "Coperta",
+  "material": "Materiale",
+  "seats": "Posti"
+ },
+ "reports": {
+  "ok": "✅ Ci si siede bene",
+  "broken": "🔧 Rotta",
+  "gone": "❌ Sparita"
+ },
+ "landing": {
+  "headline": "Dove posso sedermi?",
+  "lead": "Panchine pubbliche con schienale in Romania, come indicate in OpenStreetMap, più le segnalazioni delle persone.",
+  "cards": [
+   [
+    "🚶",
+    "Una sosta lungo la strada",
+    "Utile se cammini piano e hai bisogno di pause."
+   ],
+   [
+    "🔧",
+    "Panchina rotta?",
+    "Segnala una panchina danneggiata o mancante."
+   ]
+  ],
+  "faq": [
+   [
+    "Perché manca una panchina?",
+    "Compaiono solo le panchine indicate con schienale in OpenStreetMap. Puoi aggiungere il dettaglio lì."
+   ],
+   [
+    "Braccioli e copertura sono sempre indicati?",
+    "No. Molte panchine non hanno questi dati, quindi i filtri possono nasconderle."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sì",
+  "no": "no",
+  "wood": "legno",
+  "metal": "metallo",
+  "stone": "pietra",
+  "concrete": "cemento",
+  "plastic": "plastica"
+ },
+ "filters": {
+  "arm": "💪 Braccioli",
+  "cov": "☂️ Coperta"
+ }
+}

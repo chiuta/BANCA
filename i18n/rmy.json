@@ -1,0 +1,55 @@
+{
+ "tagline": "bènke vaś ćinimos",
+ "singular": "Bènka",
+ "fields": {
+  "backrest": "Dumesqo than",
+  "armrest": "Vastenqe thana",
+  "covered": "Ućhardi",
+  "material": "Materiàlo",
+  "seats": "Thana"
+ },
+ "reports": {
+  "ok": "✅ Śaj beśel pes",
+  "broken": "🔧 Phagli",
+  "gone": "❌ Maj naj"
+ },
+ "landing": {
+  "headline": "Kaj śaj beśav?",
+  "lead": "Publikane bènke dumesqe thanesa ande Rumùnia, sar si markome ande OpenStreetMap, thaj e manuśenqe raportură.",
+  "cards": [
+   [
+    "🚶",
+    "Ćinimos po drom",
+    "Laććho kana phires lokhores thaj trubun tuqe pàuze."
+   ],
+   [
+    "🔧",
+    "Phagli bènka?",
+    "Phen kana jekh bènka si phagli vaj maj naj."
+   ]
+  ],
+  "faq": [
+   [
+    "Soske falil jekh bènka?",
+    "Dićhon numa e bènke markome dumesqe thanesa ande OpenStreetMap. Śaj thos o detàlio othe."
+   ],
+   [
+    "Ʒanel pes sagda vaś vastenqe thana thaj ućharipen?",
+    "Na. But bènkan naj kala detàlie, anda kodo e filtrur śaj garaven len."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "va",
+  "no": "na",
+  "wood": "kaśt",
+  "metal": "metàlo",
+  "stone": "barr",
+  "concrete": "betòno",
+  "plastic": "plàstiko"
+ },
+ "filters": {
+  "arm": "💪 Vastenqe thanença",
+  "cov": "☂️ Ućharde"
+ }
+}

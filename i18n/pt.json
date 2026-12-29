@@ -1,0 +1,55 @@
+{
+ "tagline": "bancos para descansar",
+ "singular": "Banco",
+ "fields": {
+  "backrest": "Encosto",
+  "armrest": "Apoios de braços",
+  "covered": "Coberto",
+  "material": "Material",
+  "seats": "Lugares"
+ },
+ "reports": {
+  "ok": "✅ Dá para sentar",
+  "broken": "🔧 Partido",
+  "gone": "❌ Desapareceu"
+ },
+ "landing": {
+  "headline": "Onde me posso sentar?",
+  "lead": "Bancos públicos com encosto na Roménia, tal como marcados no OpenStreetMap, mais os reportes das pessoas.",
+  "cards": [
+   [
+    "🚶",
+    "Uma pausa pelo caminho",
+    "Útil quando andas devagar e precisas de parar."
+   ],
+   [
+    "🔧",
+    "Banco partido?",
+    "Reporta um banco danificado ou desaparecido."
+   ]
+  ],
+  "faq": [
+   [
+    "Porque falta um banco?",
+    "Só aparecem os bancos marcados com encosto no OpenStreetMap. Podes acrescentar esse detalhe lá."
+   ],
+   [
+    "Sabe-se sempre se há apoios de braços e cobertura?",
+    "Não. Muitos bancos não têm estes detalhes, por isso os filtros podem escondê-los."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sim",
+  "no": "não",
+  "wood": "madeira",
+  "metal": "metal",
+  "stone": "pedra",
+  "concrete": "betão",
+  "plastic": "plástico"
+ },
+ "filters": {
+  "arm": "💪 Com braços",
+  "cov": "☂️ Coberto"
+ }
+}

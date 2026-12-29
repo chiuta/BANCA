@@ -1,0 +1,55 @@
+{
+ "tagline": "scamna ad quiescendum",
+ "singular": "Scamnum",
+ "fields": {
+  "backrest": "Reclinatorium",
+  "armrest": "Bracchiola",
+  "covered": "Tectum",
+  "material": "Materia",
+  "seats": "Sedes"
+ },
+ "reports": {
+  "ok": "✅ Ad sedendum bonum",
+  "broken": "🔧 Fractum",
+  "gone": "❌ Sublatum"
+ },
+ "landing": {
+  "headline": "Ubi sedere possum?",
+  "lead": "Scamna publica reclinatorio instructa in Romania, ut in OpenStreetMap notantur, cum nuntiis hominum.",
+  "cards": [
+   [
+    "🚶",
+    "Quies in via",
+    "Utile cum lente ambulas et quiete eges."
+   ],
+   [
+    "🔧",
+    "Scamnum fractum?",
+    "Nuntia scamnum laesum aut ablatum."
+   ]
+  ],
+  "faq": [
+   [
+    "Cur scamnum deest?",
+    "Tantum scamna apparent quae in OpenStreetMap reclinatorium habere notantur. Illic rem addere potes."
+   ],
+   [
+    "Semperne bracchiola et tectum nota sunt?",
+    "Minime. Multa scamna his notis carent, itaque cribra ea celare possunt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ita",
+  "no": "non",
+  "wood": "lignum",
+  "metal": "metallum",
+  "stone": "lapis",
+  "concrete": "opus caementicium",
+  "plastic": "materia plastica"
+ },
+ "filters": {
+  "arm": "💪 Bracchiola",
+  "cov": "☂️ Tectum"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "lavičky na oddych",
+ "singular": "Lavička",
+ "fields": {
+  "backrest": "Operadlo",
+  "armrest": "Opierky rúk",
+  "covered": "Zastrešená",
+  "material": "Materiál",
+  "seats": "Počet miest"
+ },
+ "reports": {
+  "ok": "✅ Dá sa sedieť",
+  "broken": "🔧 Pokazená",
+  "gone": "❌ Už tam nie je"
+ },
+ "landing": {
+  "headline": "Kde si môžem sadnúť?",
+  "lead": "Verejné lavičky s operadlom v Rumunsku tak, ako sú označené v OpenStreetMap, plus hlásenia ľudí.",
+  "cards": [
+   [
+    "🚶",
+    "Oddych po ceste",
+    "Hodí sa, keď kráčaš pomaly a potrebuješ prestávky."
+   ],
+   [
+    "🔧",
+    "Pokazená lavička?",
+    "Nahlás poškodenú alebo chýbajúcu lavičku."
+   ]
+  ],
+  "faq": [
+   [
+    "Prečo tu chýba niektorá lavička?",
+    "Zobrazujú sa iba lavičky, ktoré majú v OpenStreetMap uvedené operadlo. Tento údaj tam môžeš doplniť."
+   ],
+   [
+    "Sú opierky a zastrešenie vždy známe?",
+    "Nie. Mnohým lavičkám tieto údaje chýbajú, takže ich filtre môžu skryť."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "áno",
+  "no": "nie",
+  "wood": "drevo",
+  "metal": "kov",
+  "stone": "kameň",
+  "concrete": "betón",
+  "plastic": "plast"
+ },
+ "filters": {
+  "arm": "💪 S opierkami",
+  "cov": "☂️ Zastrešené"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "dinlenmek için banklar",
+ "singular": "Bank",
+ "fields": {
+  "backrest": "Sırtlık",
+  "armrest": "Kolçak",
+  "covered": "Üstü kapalı",
+  "material": "Malzeme",
+  "seats": "Oturma yeri"
+ },
+ "reports": {
+  "ok": "✅ Oturulur",
+  "broken": "🔧 Kırık",
+  "gone": "❌ Artık yok"
+ },
+ "landing": {
+  "headline": "Nereye oturabilirim?",
+  "lead": "Romanya'daki sırtlıklı umumi banklar; OpenStreetMap'te etiketlendiği gibi, insanların bildirimleriyle.",
+  "cards": [
+   [
+    "🚶",
+    "Yolda bir mola",
+    "Yavaş yürüyor ve ara vermen gerekiyorsa işine yarar."
+   ],
+   [
+    "🔧",
+    "Kırık bank mı?",
+    "Hasarlı ya da kaybolmuş bankı bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Bir bank neden görünmüyor?",
+    "Yalnızca OpenStreetMap'te sırtlıklı olarak etiketlenen banklar görünür. Bu ayrıntıyı orada ekleyebilirsin."
+   ],
+   [
+    "Kolçak ve üst örtü her zaman biliniyor mu?",
+    "Hayır. Birçok bankta bu bilgiler yok, bu yüzden filtreler onları gizleyebilir."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "evet",
+  "no": "hayır",
+  "wood": "ahşap",
+  "metal": "metal",
+  "stone": "taş",
+  "concrete": "beton",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Kolçaklı",
+  "cov": "☂️ Üstü kapalı"
+ }
+}

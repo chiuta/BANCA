@@ -1,0 +1,55 @@
+{
+ "tagline": "lavičky k odpočinku",
+ "singular": "Lavička",
+ "fields": {
+  "backrest": "Opěradlo",
+  "armrest": "Područky",
+  "covered": "Zastřešení",
+  "material": "Materiál",
+  "seats": "Počet míst"
+ },
+ "reports": {
+  "ok": "✅ Dá se sedět",
+  "broken": "🔧 Rozbitá",
+  "gone": "❌ Zmizela"
+ },
+ "landing": {
+  "headline": "Kde si můžu sednout?",
+  "lead": "Veřejné lavičky s opěradlem v Rumunsku podle značení v OpenStreetMap a hlášení lidí.",
+  "cards": [
+   [
+    "🚶",
+    "Odpočinek po cestě",
+    "Hodí se, když chodíte pomalu a potřebujete přestávky."
+   ],
+   [
+    "🔧",
+    "Rozbitá lavička?",
+    "Nahlaste poškozenou nebo chybějící lavičku."
+   ]
+  ],
+  "faq": [
+   [
+    "Proč některá lavička chybí?",
+    "Zobrazují se jen lavičky, které mají v OpenStreetMap vyznačené opěradlo. Údaj tam můžete doplnit."
+   ],
+   [
+    "Jsou područky a zastřešení vždy známé?",
+    "Ne. U mnoha laviček tyto údaje chybí, takže je filtry mohou skrýt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ano",
+  "no": "ne",
+  "wood": "dřevo",
+  "metal": "kov",
+  "stone": "kámen",
+  "concrete": "beton",
+  "plastic": "plast"
+ },
+ "filters": {
+  "arm": "💪 Područky",
+  "cov": "☂️ Zastřešené"
+ }
+}

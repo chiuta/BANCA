@@ -1,0 +1,55 @@
+{
+ "tagline": "ławki na chwilę odpoczynku",
+ "singular": "Ławka",
+ "fields": {
+  "backrest": "Oparcie",
+  "armrest": "Podłokietniki",
+  "covered": "Zadaszona",
+  "material": "Materiał",
+  "seats": "Miejsca"
+ },
+ "reports": {
+  "ok": "✅ Można siedzieć",
+  "broken": "🔧 Zepsuta",
+  "gone": "❌ Nie ma jej"
+ },
+ "landing": {
+  "headline": "Gdzie mogę usiąść?",
+  "lead": "Publiczne ławki z oparciem w Rumunii, tak jak oznaczono je w OpenStreetMap, plus zgłoszenia ludzi.",
+  "cards": [
+   [
+    "🚶",
+    "Odpoczynek po drodze",
+    "Przydatne, gdy chodzisz powoli i potrzebujesz przerw."
+   ],
+   [
+    "🔧",
+    "Zepsuta ławka?",
+    "Zgłoś uszkodzoną lub brakującą ławkę."
+   ]
+  ],
+  "faq": [
+   [
+    "Dlaczego brakuje ławki?",
+    "Widać tylko ławki oznaczone w OpenStreetMap jako mające oparcie. Możesz tam dodać tę informację."
+   ],
+   [
+    "Czy zawsze wiadomo o podłokietnikach i zadaszeniu?",
+    "Nie. Wiele ławek nie ma tych danych, więc filtry mogą je ukrywać."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tak",
+  "no": "nie",
+  "wood": "drewno",
+  "metal": "metal",
+  "stone": "kamień",
+  "concrete": "beton",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Podłokietniki",
+  "cov": "☂️ Zadaszone"
+ }
+}

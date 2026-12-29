@@ -1,0 +1,55 @@
+{
+ "tagline": "benkoj por ripozi",
+ "singular": "Benko",
+ "fields": {
+  "backrest": "Dorsapogilo",
+  "armrest": "Brakapogiloj",
+  "covered": "Kovrita",
+  "material": "Materialo",
+  "seats": "Sidlokoj"
+ },
+ "reports": {
+  "ok": "✅ Bona por sidi",
+  "broken": "🔧 Difektita",
+  "gone": "❌ Malaperis"
+ },
+ "landing": {
+  "headline": "Kie mi povas sidi?",
+  "lead": "Publikaj benkoj kun dorsapogilo en Rumanio, kiel markite en OpenStreetMap, plus raportoj de homoj.",
+  "cards": [
+   [
+    "🚶",
+    "Ripozo survoje",
+    "Utila, kiam vi iras malrapide kaj bezonas paŭzojn."
+   ],
+   [
+    "🔧",
+    "Difektita benko?",
+    "Raportu difektitan aŭ malaperintan benkon."
+   ]
+  ],
+  "faq": [
+   [
+    "Kial iu benko mankas?",
+    "Aperas nur benkoj markitaj en OpenStreetMap kiel havantaj dorsapogilon. Vi povas aldoni la detalon tie."
+   ],
+   [
+    "Ĉu brakapogiloj kaj tegmento ĉiam estas konataj?",
+    "Ne. Al multaj benkoj mankas tiuj detaloj, do la filtriloj povas kaŝi ilin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jes",
+  "no": "ne",
+  "wood": "ligno",
+  "metal": "metalo",
+  "stone": "ŝtono",
+  "concrete": "betono",
+  "plastic": "plasto"
+ },
+ "filters": {
+  "arm": "💪 Brakapogiloj",
+  "cov": "☂️ Kovrita"
+ }
+}

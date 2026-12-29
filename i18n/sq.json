@@ -1,0 +1,55 @@
+{
+ "tagline": "stola për t'u çlodhur",
+ "singular": "Stol",
+ "fields": {
+  "backrest": "Mbështetëse shpine",
+  "armrest": "Mbështetëse krahësh",
+  "covered": "I mbuluar",
+  "material": "Materiali",
+  "seats": "Vende"
+ },
+ "reports": {
+  "ok": "✅ Mirë për t'u ulur",
+  "broken": "🔧 I prishur",
+  "gone": "❌ S'është më"
+ },
+ "landing": {
+  "headline": "Ku mund të ulem?",
+  "lead": "Stola publikë me mbështetëse shpine në Rumani, siç janë shënuar në OpenStreetMap, plus raportet e njerëzve.",
+  "cards": [
+   [
+    "🚶",
+    "Pushim gjatë rrugës",
+    "I dobishëm kur ecën ngadalë dhe të duhen pushime."
+   ],
+   [
+    "🔧",
+    "Stol i prishur?",
+    "Raporto një stol të dëmtuar ose që mungon."
+   ]
+  ],
+  "faq": [
+   [
+    "Pse mungon një stol?",
+    "Shfaqen vetëm stolat e shënuar me mbështetëse shpine në OpenStreetMap. Këtë hollësi mund ta shtosh atje."
+   ],
+   [
+    "A njihen gjithmonë mbështetëset e krahëve dhe mbulesa?",
+    "Jo. Shumë stolave u mungojnë këto hollësi, ndaj filtrat mund t'i fshehin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "po",
+  "no": "jo",
+  "wood": "dru",
+  "metal": "metal",
+  "stone": "gur",
+  "concrete": "beton",
+  "plastic": "plastikë"
+ },
+ "filters": {
+  "arm": "💪 Me mbështetëse",
+  "cov": "☂️ I mbuluar"
+ }
+}

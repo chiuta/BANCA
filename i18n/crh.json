@@ -1,0 +1,55 @@
+{
+ "tagline": "raatlanmaq içün skemleler",
+ "singular": "Skemle",
+ "fields": {
+  "backrest": "Arqalıq",
+  "armrest": "Qolluqlar",
+  "covered": "Üstü qapalı",
+  "material": "Material",
+  "seats": "Oturacaq yerler"
+ },
+ "reports": {
+  "ok": "✅ Oturmaq mümkün",
+  "broken": "🔧 Sınıq",
+  "gone": "❌ Yoq"
+ },
+ "landing": {
+  "headline": "Qayda oturıp olam?",
+  "lead": "Romaniyada arqalıqlı umumiy skemleler, OpenStreetMap'te belgilengeni kibi, ve insanlarnıñ haberleri.",
+  "cards": [
+   [
+    "🚶",
+    "Yolda raat",
+    "Yavaş yürgende ve toqtap raatlanmaq kerek olğanda qolay."
+   ],
+   [
+    "🔧",
+    "Sınıq skemlemi?",
+    "Zararlanğan yaki yoq olğan skemleni bildir."
+   ]
+  ],
+  "faq": [
+   [
+    "Niçün bir skemle körünmey?",
+    "Tek OpenStreetMap'te arqalığı belgilengen skemleler körüne. Bu tafsilâtnı anda qoşıp olasıñ."
+   ],
+   [
+    "Qolluqlar ve üstü qapalılığı er vaqıt bellimi?",
+    "Yoq. Çoq skemlede bu malümat yoq, şunıñ içün süzgüçler olarnı gizlep ola."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ebet",
+  "no": "yoq",
+  "wood": "aqaç",
+  "metal": "metall",
+  "stone": "taş",
+  "concrete": "beton",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Qolluqlı",
+  "cov": "☂️ Üstü qapalı"
+ }
+}

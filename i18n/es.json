@@ -1,0 +1,55 @@
+{
+ "tagline": "bancos para descansar",
+ "singular": "Banco",
+ "fields": {
+  "backrest": "Respaldo",
+  "armrest": "Reposabrazos",
+  "covered": "Cubierto",
+  "material": "Material",
+  "seats": "Asientos"
+ },
+ "reports": {
+  "ok": "✅ Se puede usar",
+  "broken": "🔧 Roto",
+  "gone": "❌ Ya no está"
+ },
+ "landing": {
+  "headline": "¿Dónde puedo sentarme?",
+  "lead": "Bancos públicos con respaldo de Rumanía, según las etiquetas de OpenStreetMap, más los avisos de la gente.",
+  "cards": [
+   [
+    "🚶",
+    "Un descanso en el camino",
+    "Útil si caminas despacio y necesitas pausas."
+   ],
+   [
+    "🔧",
+    "¿Banco roto?",
+    "Informa de un banco dañado o desaparecido."
+   ]
+  ],
+  "faq": [
+   [
+    "¿Por qué falta un banco?",
+    "Solo aparecen los bancos marcados con respaldo en OpenStreetMap. Puedes añadir ese detalle allí."
+   ],
+   [
+    "¿Siempre se sabe si hay reposabrazos y techo?",
+    "No. A muchos bancos les faltan estos datos, así que los filtros pueden ocultarlos."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "wood": "madera",
+  "metal": "metal",
+  "stone": "piedra",
+  "concrete": "hormigón",
+  "plastic": "plástico"
+ },
+ "filters": {
+  "arm": "💪 Reposabrazos",
+  "cov": "☂️ Cubierto"
+ }
+}
