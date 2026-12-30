@@ -1,0 +1,55 @@
+{
+ "tagline": "mabenchi ya kupumzikia",
+ "singular": "Benchi",
+ "fields": {
+  "backrest": "Egemeo la mgongo",
+  "armrest": "Egemeo za mikono",
+  "covered": "Lenye paa",
+  "material": "Nyenzo",
+  "seats": "Viti"
+ },
+ "reports": {
+  "ok": "✅ Linafaa kukaa",
+  "broken": "🔧 Limevunjika",
+  "gone": "❌ Halipo tena"
+ },
+ "landing": {
+  "headline": "Ninaweza kukaa wapi?",
+  "lead": "Mabenchi ya umma yenye egemeo nchini Romania, kama yalivyowekwa katika OpenStreetMap, pamoja na ripoti za watu.",
+  "cards": [
+   [
+    "🚶",
+    "Pumziko njiani",
+    "Inafaa unapotembea polepole na kuhitaji mapumziko."
+   ],
+   [
+    "🔧",
+    "Benchi limevunjika?",
+    "Ripoti benchi lililoharibika au linalokosekana."
+   ]
+  ],
+  "faq": [
+   [
+    "Kwa nini benchi halionekani?",
+    "Yanaonekana tu mabenchi yaliyowekwa kuwa na egemeo katika OpenStreetMap. Unaweza kuongeza maelezo hayo huko."
+   ],
+   [
+    "Je, egemeo za mikono na paa hujulikana daima?",
+    "Hapana. Mabenchi mengi hayana maelezo haya, hivyo vichujio vinaweza kuyaficha."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ndiyo",
+  "no": "hapana",
+  "wood": "mbao",
+  "metal": "chuma",
+  "stone": "jiwe",
+  "concrete": "zege",
+  "plastic": "plastiki"
+ },
+ "filters": {
+  "arm": "💪 Egemeo za mikono",
+  "cov": "☂️ Lenye paa"
+ }
+}
