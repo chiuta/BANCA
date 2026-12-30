@@ -1,0 +1,55 @@
+{
+ "tagline": "bangku untuk berehat",
+ "singular": "Bangku",
+ "fields": {
+  "backrest": "Penyandar",
+  "armrest": "Tempat letak tangan",
+  "covered": "Berbumbung",
+  "material": "Bahan",
+  "seats": "Tempat duduk"
+ },
+ "reports": {
+  "ok": "✅ Boleh diduduki",
+  "broken": "🔧 Rosak",
+  "gone": "❌ Sudah tiada"
+ },
+ "landing": {
+  "headline": "Di mana saya boleh duduk?",
+  "lead": "Bangku awam berpenyandar di Romania, seperti ditandakan di OpenStreetMap, dengan laporan orang ramai.",
+  "cards": [
+   [
+    "🚶",
+    "Rehat di perjalanan",
+    "Berguna jika anda berjalan perlahan dan perlu berhenti."
+   ],
+   [
+    "🔧",
+    "Bangku rosak?",
+    "Laporkan bangku yang rosak atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Mengapa sesebuah bangku tiada?",
+    "Hanya bangku yang ditandakan berpenyandar di OpenStreetMap dipaparkan. Anda boleh menambah butiran itu di sana."
+   ],
+   [
+    "Adakah tempat letak tangan dan bumbung sentiasa diketahui?",
+    "Tidak. Banyak bangku tiada butiran itu, jadi penapis mungkin menyembunyikannya."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "wood": "kayu",
+  "metal": "logam",
+  "stone": "batu",
+  "concrete": "konkrit",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Ada tempat letak tangan",
+  "cov": "☂️ Berbumbung"
+ }
+}
