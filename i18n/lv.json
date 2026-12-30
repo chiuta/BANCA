@@ -1,0 +1,55 @@
+{
+ "tagline": "soliņi atpūtai",
+ "singular": "Soliņš",
+ "fields": {
+  "backrest": "Atzveltne",
+  "armrest": "Roku balsti",
+  "covered": "Zem jumta",
+  "material": "Materiāls",
+  "seats": "Sēdvietas"
+ },
+ "reports": {
+  "ok": "✅ Var sēdēt",
+  "broken": "🔧 Salauzts",
+  "gone": "❌ Pazudis"
+ },
+ "landing": {
+  "headline": "Kur var apsēsties?",
+  "lead": "Publiskie soliņi ar atzveltni Rumānijā pēc OpenStreetMap, kā arī cilvēku ziņojumi.",
+  "cards": [
+   [
+    "🚶",
+    "Atpūta ceļā",
+    "Noder, ja ej lēni un vajag pauzes."
+   ],
+   [
+    "🔧",
+    "Salauzts soliņš?",
+    "Ziņo par bojātu vai pazudušu soliņu."
+   ]
+  ],
+  "faq": [
+   [
+    "Kāpēc kāda soliņa trūkst?",
+    "Redzami tikai soliņi, kas OpenStreetMap atzīmēti ar atzveltni. To var pievienot tur."
+   ],
+   [
+    "Vai roku balsti un jumts vienmēr zināmi?",
+    "Nē. Daudziem soliņiem šo ziņu nav, tāpēc filtri tos var paslēpt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jā",
+  "no": "nē",
+  "wood": "koks",
+  "metal": "metāls",
+  "stone": "akmens",
+  "concrete": "betons",
+  "plastic": "plastmasa"
+ },
+ "filters": {
+  "arm": "💪 Roku balsti",
+  "cov": "☂️ Zem jumta"
+ }
+}

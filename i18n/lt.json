@@ -1,0 +1,55 @@
+{
+ "tagline": "suoliukai poilsiui",
+ "singular": "Suoliukas",
+ "fields": {
+  "backrest": "Atlošas",
+  "armrest": "Porankiai",
+  "covered": "Po stogu",
+  "material": "Medžiaga",
+  "seats": "Sėdimos vietos"
+ },
+ "reports": {
+  "ok": "✅ Galima sėdėti",
+  "broken": "🔧 Sulūžęs",
+  "gone": "❌ Dingęs"
+ },
+ "landing": {
+  "headline": "Kur galima prisėsti?",
+  "lead": "Vieši suoliukai su atlošu Rumunijoje pagal OpenStreetMap ir žmonių pranešimai.",
+  "cards": [
+   [
+    "🚶",
+    "Poilsis kelyje",
+    "Praverčia, kai einate lėtai ir reikia pertraukų."
+   ],
+   [
+    "🔧",
+    "Sulūžęs suoliukas?",
+    "Praneškite apie apgadintą ar dingusį suoliuką."
+   ]
+  ],
+  "faq": [
+   [
+    "Kodėl trūksta suoliuko?",
+    "Rodomi tik OpenStreetMap su atlošu pažymėti suoliukai. Tai galite pridėti ten."
+   ],
+   [
+    "Ar porankiai ir stogas visada žinomi?",
+    "Ne. Daugelio suoliukų šių duomenų nėra, todėl filtrai gali juos paslėpti."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "taip",
+  "no": "ne",
+  "wood": "mediena",
+  "metal": "metalas",
+  "stone": "akmuo",
+  "concrete": "betonas",
+  "plastic": "plastikas"
+ },
+ "filters": {
+  "arm": "💪 Porankiai",
+  "cov": "☂️ Po stogu"
+ }
+}

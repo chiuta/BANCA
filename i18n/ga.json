@@ -1,0 +1,55 @@
+{
+ "tagline": "binsí le haghaidh scíthe",
+ "singular": "Binse",
+ "fields": {
+  "backrest": "Taca droma",
+  "armrest": "Taca uillinne",
+  "covered": "Faoi dhíon",
+  "material": "Ábhar",
+  "seats": "Suíochán"
+ },
+ "reports": {
+  "ok": "✅ Ceart le suí air",
+  "broken": "🔧 Briste",
+  "gone": "❌ Imithe"
+ },
+ "landing": {
+  "headline": "Cá bhféadfaidh mé suí?",
+  "lead": "Binsí poiblí le taca droma sa Rómáin, mar atá in OpenStreetMap, móide tuairiscí ó dhaoine.",
+  "cards": [
+   [
+    "🚶",
+    "Scíth ar an mbealach",
+    "Úsáideach nuair a shiúlann tú go mall agus nuair a theastaíonn sosanna."
+   ],
+   [
+    "🔧",
+    "Binse briste?",
+    "Tuairiscigh binse damáiste nó ar iarraidh."
+   ]
+  ],
+  "faq": [
+   [
+    "Cén fáth a bhfuil binse ar iarraidh?",
+    "Ní thaispeántar ach binsí a bhfuil taca droma luaite leo in OpenStreetMap. Is féidir an sonra a chur leis ansin."
+   ],
+   [
+    "An mbíonn eolas faoi thacaí uillinne agus díon i gcónaí?",
+    "Ní bhíonn. Níl na sonraí seo ag go leor binsí, mar sin d’fhéadfadh scagairí iad a cheilt."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "tá",
+  "no": "níl",
+  "wood": "adhmad",
+  "metal": "miotal",
+  "stone": "cloch",
+  "concrete": "coincréit",
+  "plastic": "plaisteach"
+ },
+ "filters": {
+  "arm": "💪 Tacaí uillinne",
+  "cov": "☂️ Faoi dhíon"
+ }
+}

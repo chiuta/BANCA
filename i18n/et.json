@@ -1,0 +1,55 @@
+{
+ "tagline": "pingid puhkamiseks",
+ "singular": "Pink",
+ "fields": {
+  "backrest": "Seljatugi",
+  "armrest": "Käetoed",
+  "covered": "Katusega",
+  "material": "Materjal",
+  "seats": "Istekohti"
+ },
+ "reports": {
+  "ok": "✅ Sobib istumiseks",
+  "broken": "🔧 Katki",
+  "gone": "❌ Kadunud"
+ },
+ "landing": {
+  "headline": "Kus saab istuda?",
+  "lead": "Rumeenia avalikud seljatoega pingid OpenStreetMapi järgi ning inimeste teated.",
+  "cards": [
+   [
+    "🚶",
+    "Puhkus teel",
+    "Kasulik, kui käid aeglaselt ja vajad pause."
+   ],
+   [
+    "🔧",
+    "Katkine pink?",
+    "Teata katkisest või puuduvast pingist."
+   ]
+  ],
+  "faq": [
+   [
+    "Miks mõni pink puudub?",
+    "Näha on ainult OpenStreetMapis seljatoega märgitud pingid. Selle saab seal lisada."
+   ],
+   [
+    "Kas käetoed ja katus on alati teada?",
+    "Ei. Paljudel pinkidel need andmed puuduvad, seega võivad filtrid neid peita."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jah",
+  "no": "ei",
+  "wood": "puit",
+  "metal": "metall",
+  "stone": "kivi",
+  "concrete": "betoon",
+  "plastic": "plast"
+ },
+ "filters": {
+  "arm": "💪 Käetoed",
+  "cov": "☂️ Katusega"
+ }
+}

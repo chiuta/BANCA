@@ -1,0 +1,55 @@
+{
+ "tagline": "bankjes om te rusten",
+ "singular": "Bankje",
+ "fields": {
+  "backrest": "Rugleuning",
+  "armrest": "Armleuningen",
+  "covered": "Overdekt",
+  "material": "Materiaal",
+  "seats": "Zitplaatsen"
+ },
+ "reports": {
+  "ok": "✅ Prima om te zitten",
+  "broken": "🔧 Kapot",
+  "gone": "❌ Verdwenen"
+ },
+ "landing": {
+  "headline": "Waar kan ik zitten?",
+  "lead": "Openbare bankjes met rugleuning in Roemenië, zoals vastgelegd in OpenStreetMap, plus meldingen van mensen.",
+  "cards": [
+   [
+    "🚶",
+    "Onderweg uitrusten",
+    "Handig als je langzaam loopt en pauzes nodig hebt."
+   ],
+   [
+    "🔧",
+    "Kapot bankje?",
+    "Meld een beschadigd of verdwenen bankje."
+   ]
+  ],
+  "faq": [
+   [
+    "Waarom ontbreekt een bankje?",
+    "Alleen bankjes met rugleuning in OpenStreetMap verschijnen. Je kunt dat daar toevoegen."
+   ],
+   [
+    "Zijn armleuningen en overkapping altijd bekend?",
+    "Nee. Bij veel bankjes ontbreekt dit, dus filters kunnen ze verbergen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nee",
+  "wood": "hout",
+  "metal": "metaal",
+  "stone": "steen",
+  "concrete": "beton",
+  "plastic": "kunststof"
+ },
+ "filters": {
+  "arm": "💪 Armleuningen",
+  "cov": "☂️ Overdekt"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "penkkejä levähdykseen",
+ "singular": "Penkki",
+ "fields": {
+  "backrest": "Selkänoja",
+  "armrest": "Käsinojat",
+  "covered": "Katettu",
+  "material": "Materiaali",
+  "seats": "Istumapaikkoja"
+ },
+ "reports": {
+  "ok": "✅ Hyvä istua",
+  "broken": "🔧 Rikki",
+  "gone": "❌ Kadonnut"
+ },
+ "landing": {
+  "headline": "Missä voin istua?",
+  "lead": "Romanian julkiset selkänojalliset penkit OpenStreetMapin mukaan sekä ihmisten ilmoitukset.",
+  "cards": [
+   [
+    "🚶",
+    "Levähdys matkalla",
+    "Kätevä, kun kävelee hitaasti ja tarvitsee taukoja."
+   ],
+   [
+    "🔧",
+    "Rikkinäinen penkki?",
+    "Ilmoita vaurioituneesta tai puuttuvasta penkistä."
+   ]
+  ],
+  "faq": [
+   [
+    "Miksi jokin penkki puuttuu?",
+    "Vain OpenStreetMapissa selkänojallisiksi merkityt penkit näkyvät. Voit lisätä tiedon sinne."
+   ],
+   [
+    "Tunnetaanko käsinojat ja katos aina?",
+    "Ei. Monelta penkiltä tiedot puuttuvat, joten suodattimet voivat piilottaa ne."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "kyllä",
+  "no": "ei",
+  "wood": "puu",
+  "metal": "metalli",
+  "stone": "kivi",
+  "concrete": "betoni",
+  "plastic": "muovi"
+ },
+ "filters": {
+  "arm": "💪 Käsinojat",
+  "cov": "☂️ Katettu"
+ }
+}

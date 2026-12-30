@@ -1,0 +1,55 @@
+{
+ "tagline": "klopi za počitek",
+ "singular": "Klop",
+ "fields": {
+  "backrest": "Naslonjalo",
+  "armrest": "Naslonjali za roke",
+  "covered": "Pokrito",
+  "material": "Material",
+  "seats": "Sedeži"
+ },
+ "reports": {
+  "ok": "✅ Primerno za sedenje",
+  "broken": "🔧 Polomljeno",
+  "gone": "❌ Ni je več"
+ },
+ "landing": {
+  "headline": "Kje lahko sedem?",
+  "lead": "Javne klopi z naslonjalom v Romuniji po OpenStreetMap in sporočila ljudi.",
+  "cards": [
+   [
+    "🚶",
+    "Počitek na poti",
+    "Priročno, če hodite počasi in potrebujete odmore."
+   ],
+   [
+    "🔧",
+    "Polomljena klop?",
+    "Sporočite poškodovano ali manjkajočo klop."
+   ]
+  ],
+  "faq": [
+   [
+    "Zakaj klop manjka?",
+    "Prikazane so le klopi z naslonjalom v OpenStreetMap. Podatek lahko dodate tam."
+   ],
+   [
+    "Sta naslonjali in streha vedno znana?",
+    "Ne. Pri mnogih klopeh ti podatki manjkajo, zato jih filtri lahko skrijejo."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "wood": "les",
+  "metal": "kovina",
+  "stone": "kamen",
+  "concrete": "beton",
+  "plastic": "plastika"
+ },
+ "filters": {
+  "arm": "💪 Naslonjali za roke",
+  "cov": "☂️ Pokrito"
+ }
+}

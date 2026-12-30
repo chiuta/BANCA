@@ -1,0 +1,55 @@
+{
+ "tagline": "bankijiet għall-mistrieħ",
+ "singular": "Bank",
+ "fields": {
+  "backrest": "Dahar",
+  "armrest": "Fejn isserraħ idejk",
+  "covered": "Imsaqqaf",
+  "material": "Materjal",
+  "seats": "Postijiet bilqiegħda"
+ },
+ "reports": {
+  "ok": "✅ Tajjeb biex tpoġġi",
+  "broken": "🔧 Miksur",
+  "gone": "❌ M’għadux hemm"
+ },
+ "landing": {
+  "headline": "Fejn nista’ npoġġi?",
+  "lead": "Bankijiet pubbliċi bid-dahar fir-Rumanija, kif immarkati f’OpenStreetMap, flimkien mar-rapporti tan-nies.",
+  "cards": [
+   [
+    "🚶",
+    "Mistrieħ fit-triq",
+    "Utli meta timxi bil-mod u teħtieġ waqfiet."
+   ],
+   [
+    "🔧",
+    "Bank miksur?",
+    "Irrapporta bank bil-ħsara jew nieqes."
+   ]
+  ],
+  "faq": [
+   [
+    "Għaliex hemm bank nieqes?",
+    "Jidhru biss bankijiet immarkati bid-dahar f’OpenStreetMap. Tista’ żżid id-dettall hemm."
+   ],
+   [
+    "Id-dettalji dwar l-idejn u s-saqaf dejjem magħrufa?",
+    "Le. Ħafna bankijiet m’għandhomx dawn id-dettalji, għalhekk il-filtri jistgħu jaħbuhom."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "iva",
+  "no": "le",
+  "wood": "injam",
+  "metal": "metall",
+  "stone": "ġebel",
+  "concrete": "konkrit",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Fejn isserraħ idejk",
+  "cov": "☂️ Imsaqqaf"
+ }
+}

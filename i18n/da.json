@@ -1,0 +1,55 @@
+{
+ "tagline": "bænke til et hvil",
+ "singular": "Bænk",
+ "fields": {
+  "backrest": "Ryglæn",
+  "armrest": "Armlæn",
+  "covered": "Overdækket",
+  "material": "Materiale",
+  "seats": "Pladser"
+ },
+ "reports": {
+  "ok": "✅ God at sidde på",
+  "broken": "🔧 I stykker",
+  "gone": "❌ Væk"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg sidde?",
+  "lead": "Offentlige bænke med ryglæn i Rumænien, som de er registreret i OpenStreetMap, plus folks indberetninger.",
+  "cards": [
+   [
+    "🚶",
+    "Et hvil på vejen",
+    "Praktisk, når man går langsomt og har brug for pauser."
+   ],
+   [
+    "🔧",
+    "Ødelagt bænk?",
+    "Indberet en beskadiget eller manglende bænk."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvorfor mangler en bænk?",
+    "Kun bænke med ryglæn registreret i OpenStreetMap vises. Du kan tilføje oplysningen dér."
+   ],
+   [
+    "Kendes armlæn og overdækning altid?",
+    "Nej. Mange bænke mangler disse oplysninger, så filtrene kan skjule dem."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "wood": "træ",
+  "metal": "metal",
+  "stone": "sten",
+  "concrete": "beton",
+  "plastic": "plast"
+ },
+ "filters": {
+  "arm": "💪 Armlæn",
+  "cov": "☂️ Overdækket"
+ }
+}

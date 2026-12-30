@@ -1,0 +1,55 @@
+{
+ "tagline": "bänkar för en paus",
+ "singular": "Bänk",
+ "fields": {
+  "backrest": "Ryggstöd",
+  "armrest": "Armstöd",
+  "covered": "Under tak",
+  "material": "Material",
+  "seats": "Sittplatser"
+ },
+ "reports": {
+  "ok": "✅ Bra att sitta på",
+  "broken": "🔧 Trasig",
+  "gone": "❌ Borta"
+ },
+ "landing": {
+  "headline": "Var kan jag sitta?",
+  "lead": "Offentliga bänkar med ryggstöd i Rumänien, enligt OpenStreetMap, plus folks rapporter.",
+  "cards": [
+   [
+    "🚶",
+    "Vila på vägen",
+    "Bra när man går långsamt och behöver pauser."
+   ],
+   [
+    "🔧",
+    "Trasig bänk?",
+    "Rapportera en skadad eller försvunnen bänk."
+   ]
+  ],
+  "faq": [
+   [
+    "Varför saknas en bänk?",
+    "Bara bänkar med ryggstöd i OpenStreetMap visas. Du kan lägga till uppgiften där."
+   ],
+   [
+    "Är armstöd och tak alltid kända?",
+    "Nej. Många bänkar saknar uppgifterna, så filtren kan dölja dem."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nej",
+  "wood": "trä",
+  "metal": "metall",
+  "stone": "sten",
+  "concrete": "betong",
+  "plastic": "plast"
+ },
+ "filters": {
+  "arm": "💪 Armstöd",
+  "cov": "☂️ Under tak"
+ }
+}
