@@ -1,0 +1,55 @@
+{
+ "tagline": "benker til en hvil",
+ "singular": "Benk",
+ "fields": {
+  "backrest": "Ryggstøtte",
+  "armrest": "Armlener",
+  "covered": "Under tak",
+  "material": "Materiale",
+  "seats": "Sitteplasser"
+ },
+ "reports": {
+  "ok": "✅ Fin å sitte på",
+  "broken": "🔧 Ødelagt",
+  "gone": "❌ Borte"
+ },
+ "landing": {
+  "headline": "Hvor kan jeg sitte?",
+  "lead": "Offentlige benker med ryggstøtte i Romania, slik de er merket i OpenStreetMap, pluss folks rapporter.",
+  "cards": [
+   [
+    "🚶",
+    "En hvil underveis",
+    "Praktisk når du går sakte og trenger pauser."
+   ],
+   [
+    "🔧",
+    "Ødelagt benk?",
+    "Meld fra om en skadet eller manglende benk."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvorfor mangler en benk?",
+    "Bare benker merket med ryggstøtte i OpenStreetMap vises. Du kan legge til opplysningen der."
+   ],
+   [
+    "Er armlener og tak alltid kjent?",
+    "Nei. Mange benker mangler disse opplysningene, så filtrene kan skjule dem."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ja",
+  "no": "nei",
+  "wood": "tre",
+  "metal": "metall",
+  "stone": "stein",
+  "concrete": "betong",
+  "plastic": "plast"
+ },
+ "filters": {
+  "arm": "💪 Armlener",
+  "cov": "☂️ Under tak"
+ }
+}

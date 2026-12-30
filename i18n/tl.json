@@ -1,0 +1,55 @@
+{
+ "tagline": "mga bangko para magpahinga",
+ "singular": "Bangko",
+ "fields": {
+  "backrest": "Sandalan",
+  "armrest": "Patungan ng braso",
+  "covered": "May bubong",
+  "material": "Materyal",
+  "seats": "Mga upuan"
+ },
+ "reports": {
+  "ok": "✅ Maayos upuan",
+  "broken": "🔧 Sira",
+  "gone": "❌ Wala na"
+ },
+ "landing": {
+  "headline": "Saan ako puwedeng umupo?",
+  "lead": "Mga pampublikong bangko na may sandalan sa Romania, ayon sa pagkaka-tag sa OpenStreetMap, at mga ulat ng tao.",
+  "cards": [
+   [
+    "🚶",
+    "Pahinga sa daan",
+    "Kapaki-pakinabang kung mabagal kang maglakad at kailangang magpahinga."
+   ],
+   [
+    "🔧",
+    "Sirang bangko?",
+    "Iulat ang nasira o nawawalang bangko."
+   ]
+  ],
+  "faq": [
+   [
+    "Bakit may kulang na bangko?",
+    "Mga bangko lang na may tag na sandalan sa OpenStreetMap ang lumalabas. Maaari mong idagdag ang detalye roon."
+   ],
+   [
+    "Laging alam ba ang patungan ng braso at bubong?",
+    "Hindi. Maraming bangko ang walang ganitong detalye, kaya maaaring itago sila ng mga filter."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "oo",
+  "no": "hindi",
+  "wood": "kahoy",
+  "metal": "metal",
+  "stone": "bato",
+  "concrete": "kongkreto",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Patungan ng braso",
+  "cov": "☂️ May bubong"
+ }
+}
