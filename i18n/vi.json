@@ -1,0 +1,55 @@
+{
+ "tagline": "ghế băng để nghỉ chân",
+ "singular": "Ghế băng",
+ "fields": {
+  "backrest": "Tựa lưng",
+  "armrest": "Tay vịn",
+  "covered": "Có mái che",
+  "material": "Chất liệu",
+  "seats": "Số chỗ"
+ },
+ "reports": {
+  "ok": "✅ Ngồi được",
+  "broken": "🔧 Bị hỏng",
+  "gone": "❌ Không còn"
+ },
+ "landing": {
+  "headline": "Tôi ngồi ở đâu được?",
+  "lead": "Ghế băng công cộng có tựa lưng ở Romania, theo gắn thẻ trên OpenStreetMap, kèm báo cáo của người dân.",
+  "cards": [
+   [
+    "🚶",
+    "Nghỉ chân dọc đường",
+    "Tiện khi bạn đi chậm và cần dừng nghỉ."
+   ],
+   [
+    "🔧",
+    "Ghế hỏng?",
+    "Báo ghế bị hư hoặc bị mất."
+   ]
+  ],
+  "faq": [
+   [
+    "Sao thiếu một chiếc ghế?",
+    "Chỉ hiện những ghế được gắn thẻ có tựa lưng trên OpenStreetMap. Bạn có thể thêm chi tiết này ở đó."
+   ],
+   [
+    "Tay vịn và mái che có luôn được biết không?",
+    "Không. Nhiều ghế thiếu các chi tiết này nên bộ lọc có thể ẩn chúng."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "có",
+  "no": "không",
+  "wood": "gỗ",
+  "metal": "kim loại",
+  "stone": "đá",
+  "concrete": "bê tông",
+  "plastic": "nhựa"
+ },
+ "filters": {
+  "arm": "💪 Có tay vịn",
+  "cov": "☂️ Có mái che"
+ }
+}
