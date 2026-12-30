@@ -1,0 +1,55 @@
+{
+ "tagline": "bangku untuk beristirahat",
+ "singular": "Bangku",
+ "fields": {
+  "backrest": "Sandaran punggung",
+  "armrest": "Sandaran tangan",
+  "covered": "Beratap",
+  "material": "Bahan",
+  "seats": "Tempat duduk"
+ },
+ "reports": {
+  "ok": "✅ Bisa diduduki",
+  "broken": "🔧 Rusak",
+  "gone": "❌ Sudah tidak ada"
+ },
+ "landing": {
+  "headline": "Di mana saya bisa duduk?",
+  "lead": "Bangku umum bersandaran di Rumania, sebagaimana ditandai di OpenStreetMap, plus laporan warga.",
+  "cards": [
+   [
+    "🚶",
+    "Istirahat di perjalanan",
+    "Berguna bila Anda berjalan pelan dan perlu jeda."
+   ],
+   [
+    "🔧",
+    "Bangku rusak?",
+    "Laporkan bangku yang rusak atau hilang."
+   ]
+  ],
+  "faq": [
+   [
+    "Mengapa ada bangku yang tidak muncul?",
+    "Hanya bangku yang ditandai bersandaran di OpenStreetMap yang muncul. Anda bisa menambahkan detailnya di sana."
+   ],
+   [
+    "Apakah sandaran tangan dan atap selalu diketahui?",
+    "Tidak. Banyak bangku tidak punya detail ini, jadi filter bisa menyembunyikannya."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ya",
+  "no": "tidak",
+  "wood": "kayu",
+  "metal": "logam",
+  "stone": "batu",
+  "concrete": "beton",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Sandaran tangan",
+  "cov": "☂️ Beratap"
+ }
+}
