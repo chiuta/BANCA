@@ -1,0 +1,55 @@
+{
+ "tagline": "meinciau i gael hoe",
+ "singular": "Mainc",
+ "fields": {
+  "backrest": "Cefn",
+  "armrest": "Breichiau",
+  "covered": "Dan do",
+  "material": "Deunydd",
+  "seats": "Seddi"
+ },
+ "reports": {
+  "ok": "✅ Iawn i eistedd",
+  "broken": "🔧 Wedi torri",
+  "gone": "❌ Wedi mynd"
+ },
+ "landing": {
+  "headline": "Ble alla i eistedd?",
+  "lead": "Meinciau cyhoeddus â chefn yn Rwmania, fel y'u tagiwyd yn OpenStreetMap, ynghyd ag adroddiadau pobl.",
+  "cards": [
+   [
+    "🚶",
+    "Hoe ar y ffordd",
+    "Defnyddiol pan fyddwch yn cerdded yn araf ac angen seibiannau."
+   ],
+   [
+    "🔧",
+    "Mainc wedi torri?",
+    "Rhowch wybod am fainc sydd wedi'i difrodi neu ar goll."
+   ]
+  ],
+  "faq": [
+   [
+    "Pam fod mainc ar goll?",
+    "Dim ond meinciau a dagiwyd â chefn yn OpenStreetMap sy'n ymddangos. Gallwch ychwanegu'r manylyn yno."
+   ],
+   [
+    "Ydy'r breichiau a'r to bob amser yn hysbys?",
+    "Nac ydyn. Mae llawer o feinciau heb y manylion hyn, felly gall hidlyddion eu cuddio."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ie",
+  "no": "na",
+  "wood": "pren",
+  "metal": "metel",
+  "stone": "carreg",
+  "concrete": "concrit",
+  "plastic": "plastig"
+ },
+ "filters": {
+  "arm": "💪 Breichiau",
+  "cov": "☂️ Dan do"
+ }
+}

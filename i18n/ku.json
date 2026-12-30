@@ -1,0 +1,55 @@
+{
+ "tagline": "kursiyên ji bo bêhnvedanê",
+ "singular": "Kursiya dirêj",
+ "fields": {
+  "backrest": "Piştgir",
+  "armrest": "Destgir",
+  "covered": "Serî girtî",
+  "material": "Madde",
+  "seats": "Cihên rûniştinê"
+ },
+ "reports": {
+  "ok": "✅ Ji bo rûniştinê baş e",
+  "broken": "🔧 Şikestî",
+  "gone": "❌ Êdî tune"
+ },
+ "landing": {
+  "headline": "Ez li ku dikarim rûnim?",
+  "lead": "Kursiyên giştî yên bi piştgir li Romanyayê, wek ku di OpenStreetMap de hatine nîşankirin, û ragihandinên mirovan.",
+  "cards": [
+   [
+    "🚶",
+    "Bêhnvedanek li ser rê",
+    "Bikêr e dema ku tu hêdî dimeşî û pêdiviya te bi navberan heye."
+   ],
+   [
+    "🔧",
+    "Kursî şikestiye?",
+    "Kursiyeke xerabûyî an wendabûyî ragihîne."
+   ]
+  ],
+  "faq": [
+   [
+    "Çima kursiyek kêm e?",
+    "Tenê kursiyên ku di OpenStreetMap de bi piştgir hatine nîşankirin xuya dibin. Tu dikarî wê agahiyê li wir lê zêde bikî."
+   ],
+   [
+    "Destgir û serîgirtin her tim tên zanîn?",
+    "Na. Ji bo gelek kursiyan ev agahî tune ne, loma dibe ku parzûn wan veşêrin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "erê",
+  "no": "na",
+  "wood": "dar",
+  "metal": "metal",
+  "stone": "kevir",
+  "concrete": "beton",
+  "plastic": "plastîk"
+ },
+ "filters": {
+  "arm": "💪 Destgir",
+  "cov": "☂️ Serî girtî"
+ }
+}

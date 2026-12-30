@@ -1,0 +1,55 @@
+{
+ "tagline": "amabhentshi okuphumula",
+ "singular": "Ibhentshi",
+ "fields": {
+  "backrest": "Isencikiso somhlane",
+  "armrest": "Izindawo zokubeka izingalo",
+  "covered": "Lifulelwe",
+  "material": "Izinto elakhiwe ngazo",
+  "seats": "Izihlalo"
+ },
+ "reports": {
+  "ok": "✅ Kulungele ukuhlala",
+  "broken": "🔧 Liphukile",
+  "gone": "❌ Alisekho"
+ },
+ "landing": {
+  "headline": "Ngingahlala kuphi?",
+  "lead": "Amabhentshi omphakathi anesencikiso somhlane eRomania, njengoba emakiwe ku-OpenStreetMap, kanye nemibiko yabantu.",
+  "cards": [
+   [
+    "🚶",
+    "Ukuphumula endleleni",
+    "Kusiza uma uhamba kancane futhi udinga amakhefu."
+   ],
+   [
+    "🔧",
+    "Ibhentshi eliphukile?",
+    "Bika ibhentshi elilimele noma elishodayo."
+   ]
+  ],
+  "faq": [
+   [
+    "Kungani ibhentshi lingaveli?",
+    "Kuvela kuphela amabhentshi amakwe njengananesencikiso somhlane ku-OpenStreetMap. Ungangeza lowo mniningwane khona."
+   ],
+   [
+    "Ingabe izindawo zezingalo nophahla kuhlale kwaziwa?",
+    "Cha. Amabhentshi amaningi awanayo le mininingwane, ngakho izihlungi zingawafihla."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "yebo",
+  "no": "cha",
+  "wood": "ukhuni",
+  "metal": "insimbi",
+  "stone": "itshe",
+  "concrete": "ukhonkolo",
+  "plastic": "ipulasitiki"
+ },
+ "filters": {
+  "arm": "💪 Izindawo zezingalo",
+  "cov": "☂️ Lifulelwe"
+ }
+}

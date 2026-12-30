@@ -1,0 +1,55 @@
+{
+ "tagline": "klupe za odmor",
+ "singular": "Klupa",
+ "fields": {
+  "backrest": "Naslon za leđa",
+  "armrest": "Nasloni za ruke",
+  "covered": "Natkriveno",
+  "material": "Materijal",
+  "seats": "Mjesta za sjedenje"
+ },
+ "reports": {
+  "ok": "✅ Može se sjesti",
+  "broken": "🔧 Pokvareno",
+  "gone": "❌ Nema više"
+ },
+ "landing": {
+  "headline": "Gdje mogu sjesti?",
+  "lead": "Javne klupe s naslonom u Rumuniji, kako su označene u OpenStreetMap, uz prijave građana.",
+  "cards": [
+   [
+    "🚶",
+    "Odmor na putu",
+    "Korisno kada hodate sporo i trebate pauze."
+   ],
+   [
+    "🔧",
+    "Pokvarena klupa?",
+    "Prijavite oštećenu klupu ili klupu koja nedostaje."
+   ]
+  ],
+  "faq": [
+   [
+    "Zašto neka klupa nedostaje?",
+    "Prikazuju se samo klupe koje su u OpenStreetMap označene s naslonom. Taj podatak možete tamo dodati."
+   ],
+   [
+    "Da li se uvijek zna za naslone za ruke i natkrivenost?",
+    "Ne. Za mnoge klupe ti podaci nedostaju, pa ih filteri mogu sakriti."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "da",
+  "no": "ne",
+  "wood": "drvo",
+  "metal": "metal",
+  "stone": "kamen",
+  "concrete": "beton",
+  "plastic": "plastika"
+ },
+ "filters": {
+  "arm": "💪 Nasloni za ruke",
+  "cov": "☂️ Natkriveno"
+ }
+}

@@ -1,0 +1,55 @@
+{
+ "tagline": "àwọn ìjókòó gígùn fún ìsinmi",
+ "singular": "Ìjókòó gígùn",
+ "fields": {
+  "backrest": "Ibi ìfẹ̀yìntì",
+  "armrest": "Ibi ìgbọ́wọ́lé",
+  "covered": "Ó ní òrùlé",
+  "material": "Ohun tí a fi ṣe é",
+  "seats": "Àwọn àyè ìjókòó"
+ },
+ "reports": {
+  "ok": "✅ Ó dára láti jókòó",
+  "broken": "🔧 Ó bàjẹ́",
+  "gone": "❌ Kò sí mọ́"
+ },
+ "landing": {
+  "headline": "Níbo ni mo lè jókòó?",
+  "lead": "Àwọn ìjókòó gbangba tó ní ibi ìfẹ̀yìntì ní Romania, gẹ́gẹ́ bí a ṣe sàmì sí wọn nínú OpenStreetMap, pẹ̀lú ìjábọ̀ àwọn ènìyàn.",
+  "cards": [
+   [
+    "🚶",
+    "Ìsinmi lójú ọ̀nà",
+    "Ó wúlò nígbà tí o bá ń rìn díẹ̀díẹ̀ tí o sì nílò ìsinmi."
+   ],
+   [
+    "🔧",
+    "Ìjókòó bàjẹ́?",
+    "Jábọ̀ ìjókòó tó bàjẹ́ tàbí tó sọnù."
+   ]
+  ],
+  "faq": [
+   [
+    "Kí ló dé tí ìjókòó kan kò fi hàn?",
+    "Àwọn ìjókòó tí a sàmì sí pé wọ́n ní ibi ìfẹ̀yìntì nínú OpenStreetMap nìkan ló máa hàn. O lè fi àlàyé náà kún un níbẹ̀."
+   ],
+   [
+    "Ṣé a máa ń mọ̀ nígbà gbogbo bóyá ibi ìgbọ́wọ́lé àti òrùlé wà?",
+    "Rárá. Ọ̀pọ̀ ìjókòó kò ní àlàyé wọ̀nyí, nítorí náà àwọn asẹ́ lè fi wọ́n pamọ́."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bẹ́ẹ̀ni",
+  "no": "rárá",
+  "wood": "igi",
+  "metal": "irin",
+  "stone": "òkúta",
+  "concrete": "kọ́ǹkéré",
+  "plastic": "ike"
+ },
+ "filters": {
+  "arm": "💪 Ibi ìgbọ́wọ́lé",
+  "cov": "☂️ Ó ní òrùlé"
+ }
+}

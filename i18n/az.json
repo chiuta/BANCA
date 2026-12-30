@@ -1,0 +1,55 @@
+{
+ "tagline": "dincəlmək üçün skamyalar",
+ "singular": "Skamya",
+ "fields": {
+  "backrest": "Söykənəcək",
+  "armrest": "Qoltuqaltılar",
+  "covered": "Üstü örtülü",
+  "material": "Material",
+  "seats": "Oturacaq sayı"
+ },
+ "reports": {
+  "ok": "✅ Oturmaq olar",
+  "broken": "🔧 Sınıq",
+  "gone": "❌ Yoxdur"
+ },
+ "landing": {
+  "headline": "Harada otura bilərəm?",
+  "lead": "Rumıniyada OpenStreetMap-də qeyd edildiyi kimi söykənəcəkli ictimai skamyalar və insanların bildirişləri.",
+  "cards": [
+   [
+    "🚶",
+    "Yolda bir istirahət",
+    "Yavaş gəzdiyiniz və fasiləyə ehtiyacınız olduğu zaman faydalıdır."
+   ],
+   [
+    "🔧",
+    "Sınıq skamya?",
+    "Zədələnmiş və ya itmiş skamya barədə bildirin."
+   ]
+  ],
+  "faq": [
+   [
+    "Niyə bir skamya göstərilmir?",
+    "Yalnız OpenStreetMap-də söykənəcəyi qeyd edilmiş skamyalar görünür. Bu təfərrüatı orada əlavə edə bilərsiniz."
+   ],
+   [
+    "Qoltuqaltı və örtük həmişə məlumdurmu?",
+    "Xeyr. Bir çox skamyada bu təfərrüatlar yoxdur, ona görə filtrlər onları gizlədə bilər."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bəli",
+  "no": "xeyr",
+  "wood": "taxta",
+  "metal": "metal",
+  "stone": "daş",
+  "concrete": "beton",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Qoltuqaltılar",
+  "cov": "☂️ Üstü örtülü"
+ }
+}

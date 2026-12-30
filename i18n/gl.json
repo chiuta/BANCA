@@ -1,0 +1,55 @@
+{
+ "tagline": "bancos para descansar",
+ "singular": "Banco",
+ "fields": {
+  "backrest": "Respaldo",
+  "armrest": "Apoiabrazos",
+  "covered": "Cuberto",
+  "material": "Material",
+  "seats": "Prazas"
+ },
+ "reports": {
+  "ok": "✅ Pódese sentar",
+  "broken": "🔧 Roto",
+  "gone": "❌ Xa non está"
+ },
+ "landing": {
+  "headline": "Onde podo sentar?",
+  "lead": "Bancos públicos con respaldo en Romanía, segundo están etiquetados en OpenStreetMap, máis os avisos da xente.",
+  "cards": [
+   [
+    "🚶",
+    "Un descanso polo camiño",
+    "Útil cando camiñas amodo e precisas paradas."
+   ],
+   [
+    "🔧",
+    "Banco roto?",
+    "Comunica un banco danado ou que falta."
+   ]
+  ],
+  "faq": [
+   [
+    "Por que falta un banco?",
+    "Só aparecen os bancos etiquetados con respaldo en OpenStreetMap. Podes engadir o dato alí."
+   ],
+   [
+    "Sempre se sabe se teñen apoiabrazos e cuberta?",
+    "Non. A moitos bancos fáltanlles estes datos, así que os filtros poden agochalos."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "si",
+  "no": "non",
+  "wood": "madeira",
+  "metal": "metal",
+  "stone": "pedra",
+  "concrete": "formigón",
+  "plastic": "plástico"
+ },
+ "filters": {
+  "arm": "💪 Apoiabrazos",
+  "cov": "☂️ Cuberto"
+ }
+}

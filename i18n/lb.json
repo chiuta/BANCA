@@ -1,0 +1,55 @@
+{
+ "tagline": "Bänke fir sech auszerouen",
+ "singular": "Bänk",
+ "fields": {
+  "backrest": "Réckelehn",
+  "armrest": "Äermlehnen",
+  "covered": "Iwwerdaacht",
+  "material": "Material",
+  "seats": "Sëtzplazen"
+ },
+ "reports": {
+  "ok": "✅ Gutt fir ze sëtzen",
+  "broken": "🔧 Futti",
+  "gone": "❌ Fort"
+ },
+ "landing": {
+  "headline": "Wou kann ech sëtzen?",
+  "lead": "Ëffentlech Bänke mat Réckelehn a Rumänien, wéi an OpenStreetMap agedroen, plus d'Meldunge vun de Leit.",
+  "cards": [
+   [
+    "🚶",
+    "Eng Paus ënnerwee",
+    "Praktesch, wann Dir lues gitt a Pause braucht."
+   ],
+   [
+    "🔧",
+    "Futtis Bänk?",
+    "Mellt eng beschiedegt oder feelend Bänk."
+   ]
+  ],
+  "faq": [
+   [
+    "Firwat feelt eng Bänk?",
+    "Nëmme Bänken, déi an OpenStreetMap mat Réckelehn agedroe sinn, ginn ugewisen. Dir kënnt den Detail do derbäisetzen."
+   ],
+   [
+    "Sinn Äermlehnen an Daach ëmmer bekannt?",
+    "Nee. Bei ville Bänke feelen dës Detailer, dofir kënnen d'Filtere se verstoppen."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "jo",
+  "no": "nee",
+  "wood": "Holz",
+  "metal": "Metall",
+  "stone": "Steen",
+  "concrete": "Bëtong",
+  "plastic": "Plastik"
+ },
+ "filters": {
+  "arm": "💪 Äermlehnen",
+  "cov": "☂️ Iwwerdaacht"
+ }
+}

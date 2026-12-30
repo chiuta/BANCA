@@ -1,0 +1,55 @@
+{
+ "tagline": "benci don hutawa",
+ "singular": "Benci",
+ "fields": {
+  "backrest": "Wurin jingina baya",
+  "armrest": "Wurin ɗora hannu",
+  "covered": "Mai rufi",
+  "material": "Kayan da aka yi shi",
+  "seats": "Wuraren zama"
+ },
+ "reports": {
+  "ok": "✅ Ya dace a zauna",
+  "broken": "🔧 Ya lalace",
+  "gone": "❌ Ba ya nan"
+ },
+ "landing": {
+  "headline": "A ina zan zauna?",
+  "lead": "Bencin jama'a masu wurin jingina a Romania, kamar yadda aka yi musu alama a OpenStreetMap, tare da rahotannin mutane.",
+  "cards": [
+   [
+    "🚶",
+    "Hutu a hanya",
+    "Yana da amfani idan kana tafiya a hankali kuma kana buƙatar hutawa."
+   ],
+   [
+    "🔧",
+    "Benci ya lalace?",
+    "Ba da rahoton benci da ya lalace ko ya ɓace."
+   ]
+  ],
+  "faq": [
+   [
+    "Me ya sa babu wani benci?",
+    "Bencin da aka yi wa alamar wurin jingina a OpenStreetMap kawai ke bayyana. Za ka iya ƙara bayanin a can."
+   ],
+   [
+    "Shin a kullum ana sanin wurin ɗora hannu da rufi?",
+    "A'a. Bencina da yawa ba su da waɗannan bayanai, don haka matata za su iya ɓoye su."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "eh",
+  "no": "a'a",
+  "wood": "itace",
+  "metal": "ƙarfe",
+  "stone": "dutse",
+  "concrete": "kankare",
+  "plastic": "roba"
+ },
+ "filters": {
+  "arm": "💪 Wurin ɗora hannu",
+  "cov": "☂️ Mai rufi"
+ }
+}

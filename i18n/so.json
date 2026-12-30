@@ -1,0 +1,55 @@
+{
+ "tagline": "kuraas dadweyne oo lagu nasto",
+ "singular": "Kursi dadweyne",
+ "fields": {
+  "backrest": "Dhabar-tiirsi",
+  "armrest": "Gacmo-tiirsi",
+  "covered": "Wuu daboolan yahay",
+  "material": "Walaxda",
+  "seats": "Tirada fadhiga"
+ },
+ "reports": {
+  "ok": "✅ Waa lagu fadhiisan karaa",
+  "broken": "🔧 Wuu jaban yahay",
+  "gone": "❌ Ma joogo"
+ },
+ "landing": {
+  "headline": "Xaggee ku fadhiisan karaa?",
+  "lead": "Kuraasta dadweynaha ee dhabar-tiirsiga leh ee Romania, sida ay ugu calaamadsan yihiin OpenStreetMap, iyo warbixinnada dadka.",
+  "cards": [
+   [
+    "🚶",
+    "Nasasho jidka ah",
+    "Waxtar leh markaad tartiib u socoto oo aad u baahan tahay nasasho."
+   ],
+   [
+    "🔧",
+    "Kursi jaban?",
+    "Soo sheeg kursi dhaawacan ama maqan."
+   ]
+  ],
+  "faq": [
+   [
+    "Maxaa kursi u maqan yahay?",
+    "Kaliya waxaa soo muuqda kuraasta OpenStreetMap ugu calaamadsan inay leeyihiin dhabar-tiirsi. Faahfaahinta halkaas ayaad ku dari kartaa."
+   ],
+   [
+    "Gacmo-tiirsiga iyo daboolka mar walba ma la yaqaan?",
+    "Maya. Kuraas badan faahfaahintan ma laha, markaa shaandhooyinku way qarin karaan."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "haa",
+  "no": "maya",
+  "wood": "qori",
+  "metal": "bir",
+  "stone": "dhagax",
+  "concrete": "shubka",
+  "plastic": "balaastiig"
+ },
+ "filters": {
+  "arm": "💪 Gacmo-tiirsi",
+  "cov": "☂️ Daboolan"
+ }
+}

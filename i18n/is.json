@@ -1,0 +1,55 @@
+{
+ "tagline": "bekkir til að hvíla sig",
+ "singular": "Bekkur",
+ "fields": {
+  "backrest": "Bakstoð",
+  "armrest": "Armar",
+  "covered": "Yfirbyggt",
+  "material": "Efni",
+  "seats": "Sæti"
+ },
+ "reports": {
+  "ok": "✅ Í lagi að sitja",
+  "broken": "🔧 Bilað",
+  "gone": "❌ Horfið"
+ },
+ "landing": {
+  "headline": "Hvar get ég sest?",
+  "lead": "Almenningsbekkir með bakstoð í Rúmeníu, eins og þeir eru merktir í OpenStreetMap, ásamt tilkynningum fólks.",
+  "cards": [
+   [
+    "🚶",
+    "Hvíld á leiðinni",
+    "Hentugt þegar þú gengur hægt og þarft að hvíla þig."
+   ],
+   [
+    "🔧",
+    "Brotinn bekkur?",
+    "Tilkynntu skemmdan bekk eða bekk sem vantar."
+   ]
+  ],
+  "faq": [
+   [
+    "Hvers vegna vantar bekk?",
+    "Aðeins bekkir sem eru merktir með bakstoð í OpenStreetMap birtast. Þú getur bætt þeim upplýsingum við þar."
+   ],
+   [
+    "Er alltaf vitað um arma og þak?",
+    "Nei. Þessar upplýsingar vantar um marga bekki, svo síur geta falið þá."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "já",
+  "no": "nei",
+  "wood": "viður",
+  "metal": "málmur",
+  "stone": "steinn",
+  "concrete": "steypa",
+  "plastic": "plast"
+ },
+ "filters": {
+  "arm": "💪 Armar",
+  "cov": "☂️ Yfirbyggt"
+ }
+}

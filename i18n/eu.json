@@ -1,0 +1,55 @@
+{
+ "tagline": "atseden hartzeko bankuak",
+ "singular": "Bankua",
+ "fields": {
+  "backrest": "Bizkarraldea",
+  "armrest": "Beso-euskarriak",
+  "covered": "Estalia",
+  "material": "Materiala",
+  "seats": "Eserlekuak"
+ },
+ "reports": {
+  "ok": "✅ Esertzeko moduan",
+  "broken": "🔧 Hautsita",
+  "gone": "❌ Desagertuta"
+ },
+ "landing": {
+  "headline": "Non eser naiteke?",
+  "lead": "Bizkarraldea duten banku publikoak Errumanian, OpenStreetMap-en etiketatutakoak, gehi jendearen jakinarazpenak.",
+  "cards": [
+   [
+    "🚶",
+    "Atseden bat bidean",
+    "Erabilgarria astiro ibiltzen bazara eta atsedenaldiak behar badituzu."
+   ],
+   [
+    "🔧",
+    "Banku hautsia?",
+    "Jakinarazi banku hondatu bat edo falta den bat."
+   ]
+  ],
+  "faq": [
+   [
+    "Zergatik falta da banku bat?",
+    "OpenStreetMap-en bizkarraldearekin etiketatutako bankuak bakarrik agertzen dira. Xehetasuna bertan gehi dezakezu."
+   ],
+   [
+    "Beti ezagutzen dira beso-euskarriak eta estalkia?",
+    "Ez. Banku askok ez dituzte xehetasun horiek, beraz iragazkiek ezkuta ditzakete."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "bai",
+  "no": "ez",
+  "wood": "egurra",
+  "metal": "metala",
+  "stone": "harria",
+  "concrete": "hormigoia",
+  "plastic": "plastikoa"
+ },
+ "filters": {
+  "arm": "💪 Beso-euskarriak",
+  "cov": "☂️ Estalia"
+ }
+}

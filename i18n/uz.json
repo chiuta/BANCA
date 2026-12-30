@@ -1,0 +1,55 @@
+{
+ "tagline": "dam olish uchun oʻrindiqlar",
+ "singular": "Oʻrindiq",
+ "fields": {
+  "backrest": "Suyanchiq",
+  "armrest": "Tirsak qoʻygichlar",
+  "covered": "Soyabonli",
+  "material": "Material",
+  "seats": "Oʻrinlar"
+ },
+ "reports": {
+  "ok": "✅ Oʻtirsa boʻladi",
+  "broken": "🔧 Singan",
+  "gone": "❌ Yoʻq boʻlgan"
+ },
+ "landing": {
+  "headline": "Qayerda oʻtirsam boʻladi?",
+  "lead": "Ruminiyadagi suyanchiqli ommaviy oʻrindiqlar, OpenStreetMapʼda belgilangani boʻyicha, hamda odamlarning xabarlari.",
+  "cards": [
+   [
+    "🚶",
+    "Yoʻlda dam olish",
+    "Sekin yuradigan va tanaffusga muhtoj boʻlganingizda qulay."
+   ],
+   [
+    "🔧",
+    "Singan oʻrindiqmi?",
+    "Shikastlangan yoki yoʻqolgan oʻrindiq haqida xabar bering."
+   ]
+  ],
+  "faq": [
+   [
+    "Nega baʼzi oʻrindiq xaritada yoʻq?",
+    "Faqat OpenStreetMapʼda suyanchiqli deb belgilangan oʻrindiqlar koʻrinadi. Bu maʼlumotni oʻsha yerda qoʻshishingiz mumkin."
+   ],
+   [
+    "Tirsak qoʻygich va soyabon har doim maʼlummi?",
+    "Yoʻq. Koʻp oʻrindiqlarda bu maʼlumotlar yoʻq, shuning uchun filtrlar ularni yashirishi mumkin."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "ha",
+  "no": "yoʻq",
+  "wood": "yogʻoch",
+  "metal": "metall",
+  "stone": "tosh",
+  "concrete": "beton",
+  "plastic": "plastik"
+ },
+ "filters": {
+  "arm": "💪 Tirsak qoʻygichlar",
+  "cov": "☂️ Soyabonli"
+ }
+}
