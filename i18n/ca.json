@@ -1,0 +1,55 @@
+{
+ "tagline": "bancs per descansar",
+ "singular": "Banc",
+ "fields": {
+  "backrest": "Respatller",
+  "armrest": "Reposabraços",
+  "covered": "Cobert",
+  "material": "Material",
+  "seats": "Places"
+ },
+ "reports": {
+  "ok": "✅ S'hi pot seure",
+  "broken": "🔧 Trencat",
+  "gone": "❌ Ja no hi és"
+ },
+ "landing": {
+  "headline": "On puc seure?",
+  "lead": "Bancs públics amb respatller a Romania, tal com estan marcats a OpenStreetMap, amb avisos de la gent.",
+  "cards": [
+   [
+    "🚶",
+    "Descans pel camí",
+    "Útil si camineu a poc a poc i necessiteu parar."
+   ],
+   [
+    "🔧",
+    "Banc trencat?",
+    "Informeu d'un banc malmès o desaparegut."
+   ]
+  ],
+  "faq": [
+   [
+    "Per què falta un banc?",
+    "Només es mostren els bancs marcats amb respatller a OpenStreetMap. Hi podeu afegir aquest detall."
+   ],
+   [
+    "Se sap sempre si tenen reposabraços i coberta?",
+    "No. Molts bancs no tenen aquests detalls, i els filtres els poden amagar."
+   ]
+  ]
+ },
+ "values": {
+  "yes": "sí",
+  "no": "no",
+  "wood": "fusta",
+  "metal": "metall",
+  "stone": "pedra",
+  "concrete": "formigó",
+  "plastic": "plàstic"
+ },
+ "filters": {
+  "arm": "💪 Amb reposabraços",
+  "cov": "☂️ Cobert"
+ }
+}
